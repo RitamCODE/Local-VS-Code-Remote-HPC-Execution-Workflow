@@ -1,0 +1,13 @@
+# Copy this template into ~/.ssh/config and replace the placeholders locally.
+# REMOTE_HOST: the DNS name or IP address supplied by the remote administrator.
+# REMOTE_USERNAME: your account username on the remote system.
+# Do not commit your real SSH config if it contains private hostnames or usernames.
+
+Host remote
+    HostName REMOTE_HOST
+    User REMOTE_USERNAME
+    IdentityFile ~/.ssh/id_ed25519
+    IdentitiesOnly yes
+    PubkeyAuthentication yes
+    ServerAliveInterval 60
+    ServerAliveCountMax 5

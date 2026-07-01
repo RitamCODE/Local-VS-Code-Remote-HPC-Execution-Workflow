@@ -1,0 +1,43 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Sync code to remote",
+      "type": "shell",
+      "command": "rsync",
+      "args": [
+        "-av",
+        "--delete",
+        "--exclude=.git",
+        "--exclude=.vscode",
+        "--exclude=__pycache__",
+        "--exclude=.DS_Store",
+        "--exclude=results",
+        "--exclude=outputs",
+        "--exclude=data",
+        "./LOCAL_CODE_FOLDER/",
+        "remote:/REMOTE/CODE/FOLDER/"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      }
+    },
+    {
+      "label": "Sync results from remote",
+      "type": "shell",
+      "command": "rsync",
+      "args": [
+        "-av",
+        "remote:/REMOTE/RESULTS/FOLDER/",
+        "./results/"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      }
+    }
+  ]
+}

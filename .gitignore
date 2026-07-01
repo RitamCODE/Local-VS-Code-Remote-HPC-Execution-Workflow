@@ -1,0 +1,15 @@
+.DS_Store
+.vscode/settings.json
+*.log
+results/
+outputs/
+data/
+*.mat
+*.h5
+*.ckpt
+*.pt
+*.pth
+.env
+.env.*
+__pycache__/
+*.pyc
